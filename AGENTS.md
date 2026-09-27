@@ -37,7 +37,7 @@ There are no native unit tests in `crate/`; `cargo check` plus a successful
 
 ## Local SDK overlay
 
-`crate/Cargo.toml` depends on `origin-crypto-sdk = "0.7.1-rc.10"` with the
+`crate/Cargo.toml` depends on `origin-crypto-sdk = "0.7.2"` with the
 `wasm` feature (browser entropy via Web Crypto). For local SDK iteration the
 `[patch.crates-io]` section at the bottom points at `../../origin-crypto-sdk`.
 Comment it out to resolve against crates.io.
